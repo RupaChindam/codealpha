@@ -1,0 +1,11 @@
+STOCK PORTFOLIO SUMMARY
+------------------------------
+AAPL - Quantity: 2
+Price per share: $180
+Investment Value: $360
+
+TSLA - Quantity: 3
+Price per share: $250
+Investment Value: $750
+
+Total Investment Value = $1110

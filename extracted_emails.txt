@@ -1,0 +1,5 @@
+Extracted Email Addresses
+------------------------------
+support@gmail.com
+admin@yahoo.com
+student123@outlook.com
